@@ -141,7 +141,7 @@ return cleanedJobs;
 The **AI Agent** node combines candidate specifications with job descriptions and passes them to the connected **Groq Chat Model** sub-node (`openai/gpt-oss-20b` / `openai/gpt-oss-120b`).
 
 <p align="center">
-  <img src="assets/screenshots/04-groq-ai-agent.png" alt="Groq AI Agent Configuration" width="800" />
+  <img src="assets/Screenshots/04-groq-ai-agent.png" alt="Groq AI Agent Configuration" width="800" />
 </p>
 
 #### 👤 Candidate Profile Prompt:
